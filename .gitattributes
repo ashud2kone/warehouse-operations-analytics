@@ -1,0 +1,3 @@
+# keep Unix line endings in data files so MySQL LOAD DATA works on every OS
+*.csv text eol=lf
+*.sql text eol=lf
