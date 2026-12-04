@@ -1,0 +1,4 @@
+warehouse_id,warehouse_name,city,state,opened_year
+WH01,Hyderabad Warehouse,Hyderabad,Telangana,2019
+WH02,Bengaluru Warehouse,Bengaluru,Karnataka,2020
+WH03,Pune Warehouse,Pune,Maharashtra,2023
