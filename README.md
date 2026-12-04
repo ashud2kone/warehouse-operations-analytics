@@ -266,4 +266,4 @@ Open `excel/Warehouse_Operations_Dashboard.xlsx`, click **Enable Editing**, and 
 ## Author
 
 **Ashutosh Dubey**, Data Analyst
-Hyderabad, India | ashutoshpvt30@gmail.com | [GitHub](https://github.com/ashud2kone)
+Hyderabad, India | ashutoshpvt30@gmail.com | [LinkedIn](https://www.linkedin.com/in/ashutosh-dubey18m2/) | [GitHub](https://github.com/ashud2kone)
